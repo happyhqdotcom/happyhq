@@ -1,8 +1,18 @@
-# [HappyHQ](https://happyhq.com)
+# HappyHQ — Legacy AI Workspace
 
-**The AI workspace for everyday work.**
+**An earlier chapter of HappyHQ.**
 
-An AI teammate that learns how you work. Open-source and local-first.
+This repository contains HappyHQ’s original AI workspace product. It does not describe or contain the new leadership platform.
+
+HappyHQ is moving in a new direction: executive coaching, team workshops, and AI-powered leadership intelligence for growing companies. Through Sara Hicks’s coaching practice, we’re connecting feedback, assessments, and agreed development insights to help leaders and teams understand where to focus and follow progress over time.
+
+This repository remains public as a reference for the earlier product. Its existing licenses still apply; this notice does not change them or announce a new maintenance or support commitment.
+
+Curious about what’s next? Visit [happyhq.com](https://happyhq.com) or say hello at [hello@happyhq.com](mailto:hello@happyhq.com).
+
+## About the earlier product
+
+The original product was an AI workspace with a teammate that learned workflows and helped carry out everyday tasks. The setup instructions below apply to that product.
 
 ## Requirements
 
